@@ -21,7 +21,7 @@ LabSelfCheckTest: 8 / 8 passed. If any failed, write the test name and what you 
 | 6 | Missing data | SEATS and VENUE putExtra lines commented out | Seats unavailable · Venue unavailable · map button disabled | Seats unavailable, Venue unavailable, map button disabled|Yes |
 | 7 | Map handoff | Tap Open venue in Maps | Map app opens, or "No map app available." and the screen stays open | Google Maps opened and searched for National University Manila|Yes |
 
-Screenshots attached (file names): ______________________
+Screenshots attached (file names): Salazar-CampusEvents-Screenshots.pdf
 
 ## Reflection (3–5 sentences)
 
