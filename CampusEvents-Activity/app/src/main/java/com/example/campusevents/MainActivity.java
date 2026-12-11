@@ -64,7 +64,7 @@ public class MainActivity extends AppCompatActivity {
                 return;
             }
 
-            // TODO 6 (lab slide 11): create an explicit Intent from this Activity to2147483648
+            // TODO 6 (lab slide 11): create an explicit Intent from this Activity to
             //   EventDetailsActivity.class. Add three extras using your IntentKeys constants:
             //   the title as a String, the seats as an int, and VENUE_NAME as a String.
             Intent intent = new Intent(this, EventDetailsActivity.class);
